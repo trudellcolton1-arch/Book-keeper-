@@ -13,10 +13,9 @@
        • Your phone number .......... search for  945-389-1318
        • Your name / logo ........... search for  SITE NAME
        • Hero (big top headline) .... search for  HERO SECTION
-       • Value proposition .......... search for  VALUE PROPOSITION SECTION
        • About you .................. search for  ABOUT SECTION
-       • Services ................... search for  SERVICES SECTION
        • How it works ............... search for  PROCESS SECTION
+       • Services ................... search for  SERVICES SECTION
        • Booking calendar ........... search for  CALENDLY_URL  (paste your link there)
        • Contact form ............... search for  CONTACT SECTION
        • Footer ..................... search for  FOOTER SECTION
@@ -81,13 +80,10 @@
         "@type": "OfferCatalog",
         "name": "Bookkeeping Services",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Monthly Bookkeeping & Account Reconciliation", "description": "Every transaction recorded and every account reconciled to the penny, every month." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Accounts Payable & Receivable Management", "description": "Bills paid on time, invoices sent and followed up, cash flow tracked." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Financial Statements & Monthly Reporting", "description": "Clear monthly financial statements with a plain-English walkthrough." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Payroll Support", "description": "Employees paid correctly and on schedule with tidy records behind the scenes." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tax-Season Prep & Organization for Your CPA", "description": "Books organized, labeled, and reconciled so CPA filing is faster and calmer." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Catch-Up & Cleanup Bookkeeping", "description": "Backlogged books untangled and rebuilt into clean, current records." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "QuickBooks Setup & Management", "description": "QuickBooks set up correctly from day one, or cleaned up and managed ongoing." } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Monthly Bookkeeping & Reconciliation", "description": "Timely reconciliation, clean transaction management, and clear monthly financial reporting." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Accounts Payable & Receivable", "description": "Bills paid on time, invoices tracked, and cash flow managed steadily each month." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Catch-Up & Cleanup Bookkeeping", "description": "Backlogged books untangled and rebuilt into accurate, up-to-date records." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tax-Season Prep for Your CPA", "description": "Books organized, reconciled, and ready before the CPA asks, capturing every deduction." } }
         ]
       }
     },
@@ -412,28 +408,8 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
   .ticker li{gap:1.4rem}
 }
 
-/* ============================================================
-   VALUE PROPOSITION
-   ============================================================ */
-.value{background:var(--paper);border-block:1px solid var(--line)}
-.value-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:clamp(1.5rem,4vw,3rem);margin-top:3.25rem;text-align:center;
-}
-.value-card h3{font-size:1.3rem;margin-bottom:.65rem}
-.value-card p{font-size:.97rem;color:var(--muted);max-width:34ch;margin-inline:auto}
-.value-icon{
-  width:64px;height:64px;border-radius:50%;margin:0 auto 1.3rem;
-  background:var(--plum-900);color:#fff;
-  display:grid;place-items:center;
-  box-shadow:var(--shadow-soft);
-}
-.value-icon svg{width:30px;height:30px}
-.value-cta{
-  margin-top:3.25rem;display:flex;flex-direction:column;align-items:center;gap:.9rem;
-}
+/* small note text used under call-to-action buttons */
 .value-note{font-size:.88rem;color:var(--muted)}
-@media (max-width:840px){.value-grid{grid-template-columns:1fr;gap:2.25rem}}
 
 /* ============================================================
    ABOUT
@@ -468,16 +444,15 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 }
 
 /* ============================================================
-   SERVICES
+   SERVICES — four focused services in a 2×2 grid on desktop
    ============================================================ */
-.services{background:var(--paper);border-bottom:1px solid var(--line)}
 .services-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;
   margin-top:3rem;
 }
 .service-card{
-  background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);
-  padding:1.9rem 1.7rem;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.9rem 1.7rem;box-shadow:var(--shadow-soft);
   transition:transform .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease);
 }
 .service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lift);border-color:var(--gold-500)}
@@ -489,25 +464,19 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 .service-icon svg{width:26px;height:26px}
 .service-card h3{font-size:1.22rem;margin-bottom:.6rem}
 .service-card p{font-size:.95rem;color:var(--muted)}
-/* the final card is an invitation, styled differently */
-.service-card.card-cta{
-  background:var(--plum-900);border-color:var(--plum-900);
-  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1rem;
-}
-.service-card.card-cta h3{color:var(--cream)}
-.service-card.card-cta p{color:var(--gold-200)}
-@media (max-width:960px){.services-grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:600px){.services-grid{grid-template-columns:1fr}}
+@media (max-width:700px){.services-grid{grid-template-columns:1fr}}
 
 /* ============================================================
-   HOW IT WORKS
+   HOW IT WORKS — sits on a white panel between the cream
+   About and Services sections so backgrounds keep alternating
    ============================================================ */
+.process{background:var(--paper);border-block:1px solid var(--line)}
 .steps{
   display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3.25rem;
   counter-reset:step;
 }
 .step{
-  position:relative;background:var(--paper);border:1px solid var(--line);
+  position:relative;background:var(--cream);border:1px solid var(--line);
   border-radius:var(--radius);padding:2.4rem 1.7rem 1.9rem;
   transition:transform .22s var(--ease), box-shadow .22s var(--ease);
 }
@@ -764,8 +733,8 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 
       <ul class="nav-links" id="nav-menu">
         <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
         <li><a href="#process">How It Works</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#reviews">Reviews</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li>
@@ -838,7 +807,7 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
   <div class="wrap">
     <ul>
       <li>Monthly Bookkeeping</li>
-      <li>Payroll Support</li>
+      <li>Accounts Payable &amp; Receivable</li>
       <li>QuickBooks</li>
       <li>Tax-Season Prep</li>
       <li>Catch-Up Cleanups</li>
@@ -908,161 +877,10 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 </section>
 
 <!-- ============================================================
-     VALUE PROPOSITION SECTION — what hiring Patricia actually
-     buys you. Sits right after her story, before the services.
+     PROCESS SECTION — how it works in 3 steps.
+     Sits right after Patricia's story, before the services.
      ============================================================ -->
-<section class="value" id="value" aria-labelledby="value-title">
-  <div class="wrap">
-    <div class="reveal" style="text-align:center;max-width:760px;margin-inline:auto">
-      <p class="eyebrow" style="justify-content:center">Why it's worth it</p>
-      <h2 class="section-title" id="value-title" style="margin-inline:auto">What you get back is bigger than clean books</h2>
-      <p class="section-intro" style="margin-inline:auto">Bookkeeping isn't really
-      about the numbers. It's about what accurate numbers buy you: your time,
-      your calm, and decisions you can actually trust.</p>
-    </div>
-
-    <div class="value-grid">
-      <div class="value-card reveal">
-        <div class="value-icon" aria-hidden="true">
-          <!-- clock icon -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-        </div>
-        <h3>Your time back</h3>
-        <p>The hours you spend wrestling receipts and invoices go back where they
-        belong — into your customers, your craft, and your evenings.</p>
-      </div>
-
-      <div class="value-card reveal d1">
-        <div class="value-icon" aria-hidden="true">
-          <!-- folder with check icon -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4L11 7.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-12z"/><path d="M9 14.5l2 2 4-4.5"/></svg>
-        </div>
-        <h3>Tax-ready, all year</h3>
-        <p>QuickBooks kept organized and reconciled every single month — so tax
-        season becomes a simple handoff to your CPA, not an April panic.</p>
-      </div>
-
-      <div class="value-card reveal d2">
-        <div class="value-icon" aria-hidden="true">
-          <!-- rising chart icon -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M7.5 14.5l4-4.5 3 3 5-6"/><path d="M19.5 10.5V7h-3.5"/></svg>
-        </div>
-        <h3>Decisions with confidence</h3>
-        <p>When you know exactly what's coming in and going out, pricing, hiring,
-        and growing stop being guesswork and start being choices.</p>
-      </div>
-    </div>
-
-    <div class="value-cta reveal">
-      <a class="btn btn-primary js-book-cta" href="#contact">Book a free consultation
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <span class="value-note">Free evaluation of your books &middot; new-client pricing &middot; no judgment about where they stand</span>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     SERVICES SECTION — one card per service
-     ============================================================ -->
-<section class="services" id="services" aria-labelledby="services-title">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">What I handle</p>
-      <h2 class="section-title" id="services-title">Everything your books need, under one steady hand</h2>
-      <p class="section-intro">From the monthly rhythm of reconciliation to the
-      one-time rescue of a messy backlog — pick what you need, or let's figure it
-      out together on a free call.</p>
-    </div>
-
-    <div class="services-grid">
-      <article class="service-card reveal">
-        <div class="service-icon" aria-hidden="true">
-          <!-- open book icon -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5C10.5 4 8.4 3.5 4 3.5v15c4.4 0 6.5.5 8 2 1.5-1.5 3.6-2 8-2v-15c-4.4 0-6.5.5-8 2z"/><path d="M12 5.5v15M7 8.5h2.5M7 12h2.5M14.5 8.5H17M14.5 12H17"/></svg>
-        </div>
-        <h3>Monthly Bookkeeping &amp; Reconciliation</h3>
-        <p>Every transaction recorded, every account reconciled to the penny, every
-        month — so your books always reflect reality and nothing slips through.</p>
-      </article>
-
-      <article class="service-card reveal d1">
-        <div class="service-icon" aria-hidden="true">
-          <!-- opposing arrows icon (money in / money out) -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13M13.5 4.5L17 8l-3.5 3.5"/><path d="M20 16H7M10.5 12.5L7 16l3.5 3.5"/></svg>
-        </div>
-        <h3>Accounts Payable &amp; Receivable</h3>
-        <p>Bills paid on time, invoices sent and followed up, cash flow tracked —
-        you get paid faster and never damage a vendor relationship by accident.</p>
-      </article>
-
-      <article class="service-card reveal d2">
-        <div class="service-icon" aria-hidden="true">
-          <!-- document with bar chart icon -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6V3z"/><path d="M15 3v4h4"/><path d="M9.5 17v-4M12.5 17v-6.5M15.5 17v-2.5"/></svg>
-        </div>
-        <h3>Financial Statements &amp; Reporting</h3>
-        <p>Clear monthly statements plus a plain-English walkthrough, so you always
-        know how your business is really doing — not just what's in the bank today.</p>
-      </article>
-
-      <article class="service-card reveal">
-        <div class="service-icon" aria-hidden="true">
-          <!-- two people icon (payroll / your team) -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.5-3.5 2.7-5.5 5.5-5.5s5 2 5.5 5.5"/><path d="M15.5 5.3a3.2 3.2 0 0 1 0 5.4"/><path d="M17.5 14.9c1.7.8 2.7 2.5 3 5.1"/></svg>
-        </div>
-        <h3>Payroll Support</h3>
-        <p>Your people paid correctly and on schedule, with the records kept tidy
-        behind the scenes. Payday stops being a source of stress — for anyone.</p>
-      </article>
-
-      <article class="service-card reveal d1">
-        <div class="service-icon" aria-hidden="true">
-          <!-- folder with checkmark icon (tax prep) -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4L11 7.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-12z"/><path d="M9 14.5l2 2 4-4.5"/></svg>
-        </div>
-        <h3>Tax-Season Prep for Your CPA</h3>
-        <p>Everything organized, labeled, and reconciled before your CPA ever asks.
-        Filing gets faster, cheaper, and calmer — and nothing gets missed.</p>
-      </article>
-
-      <article class="service-card reveal d2">
-        <div class="service-icon" aria-hidden="true">
-          <!-- clock rewind icon (catch-up) -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 3.5V7h3.5"/><path d="M12 8v4.5l3 1.8"/></svg>
-        </div>
-        <h3>Catch-Up &amp; Cleanup Bookkeeping</h3>
-        <p>Months — or years — behind? No lectures here. I'll untangle the backlog,
-        rebuild clean records, and get you current. It's my favorite kind of puzzle.</p>
-      </article>
-
-      <article class="service-card reveal">
-        <div class="service-icon" aria-hidden="true">
-          <!-- sliders/settings icon (QuickBooks setup) -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h9M17 17h3"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="17" r="2"/></svg>
-        </div>
-        <h3>QuickBooks Setup &amp; Management</h3>
-        <p>Set up right from day one — or fixed if it wasn't. Clean accounts,
-        sensible categories, and a system you can actually understand and use.</p>
-      </article>
-
-      <!-- Invitation card: fills the last grid spot with a CTA -->
-      <article class="service-card card-cta reveal d1">
-        <h3>Not sure what you need?</h3>
-        <p>That's completely normal — most of my clients weren't sure either.
-        Tell me where things stand and we'll sort it out together.</p>
-        <a class="btn btn-gold" href="#contact">Let's talk it through
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROCESS SECTION — how it works in 3 steps
-     ============================================================ -->
-<section id="process" aria-labelledby="process-title">
+<section class="process" id="process" aria-labelledby="process-title">
   <div class="wrap">
     <div class="reveal">
       <p class="eyebrow">How it works</p>
@@ -1104,6 +922,65 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>
         </span>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES SECTION — Patricia's four focused services
+     ============================================================ -->
+<section class="services" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">What I handle</p>
+      <h2 class="section-title" id="services-title">Everything your books need, under one steady hand</h2>
+      <p class="section-intro">Four focused services built around keeping your
+      books clean, current, and working for your business.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <!-- open book icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5C10.5 4 8.4 3.5 4 3.5v15c4.4 0 6.5.5 8 2 1.5-1.5 3.6-2 8-2v-15c-4.4 0-6.5.5-8 2z"/><path d="M12 5.5v15M7 8.5h2.5M7 12h2.5M14.5 8.5H17M14.5 12H17"/></svg>
+        </div>
+        <h3>Monthly Bookkeeping &amp; Reconciliation</h3>
+        <p>Timely reconciliation, clean transaction management, and clear monthly
+        financial reporting, giving you the numbers you need to make data-driven
+        decisions that support growth and profitability.</p>
+      </article>
+
+      <article class="service-card reveal d1">
+        <div class="service-icon" aria-hidden="true">
+          <!-- opposing arrows icon (money in / money out) -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13M13.5 4.5L17 8l-3.5 3.5"/><path d="M20 16H7M10.5 12.5L7 16l3.5 3.5"/></svg>
+        </div>
+        <h3>Accounts Payable &amp; Receivable</h3>
+        <p>Bills paid on time, invoices tracked, and cash flow managed steadily
+        each month, reducing your financial stress while keeping client and
+        vendor relationships strong.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <!-- clock rewind icon (catch-up) -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 3.5V7h3.5"/><path d="M12 8v4.5l3 1.8"/></svg>
+        </div>
+        <h3>Catch-Up &amp; Cleanup Bookkeeping</h3>
+        <p>Months or years behind? No judgment here. I untangle the backlog and
+        rebuild accurate, up-to-date books.</p>
+      </article>
+
+      <article class="service-card reveal d1">
+        <div class="service-icon" aria-hidden="true">
+          <!-- folder with checkmark icon (tax prep) -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4L11 7.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-12z"/><path d="M9 14.5l2 2 4-4.5"/></svg>
+        </div>
+        <h3>Tax-Season Prep for Your CPA</h3>
+        <p>Everything organized, reconciled, and ready before your CPA ever asks,
+        helping you capture every deduction, avoid costly mistakes and extra CPA
+        cleanup fees, and save thousands a year at tax time.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -1374,8 +1251,8 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
       </a>
       <ul class="footer-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
         <li><a href="#process">How It Works</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#reviews">Reviews</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -1533,7 +1410,7 @@ document.getElementById('contact-form').addEventListener('submit', async (e) => 
 document.getElementById('year').textContent = new Date().getFullYear();
 
 /* 6 — Scrollspy: underline the nav link for the section in view */
-const spyTargets = ['about', 'services', 'process', 'reviews', 'faq', 'contact']
+const spyTargets = ['about', 'process', 'services', 'reviews', 'faq', 'contact']
   .map((id) => document.getElementById(id))
   .filter(Boolean);
 const navAnchors = document.querySelectorAll('.nav-links a:not(.btn)');
