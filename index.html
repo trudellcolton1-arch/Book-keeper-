@@ -349,6 +349,11 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 .hero h1 em{font-style:italic;color:var(--gold-600)}
 .hero-sub{margin-top:1.4rem;max-width:52ch;color:var(--muted);font-size:1.125rem}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.hero-ctas .btn{text-align:left}
+@media (max-width:560px){
+  .hero-ctas{flex-direction:column;align-items:stretch}
+  .hero-ctas .btn{justify-content:center;text-align:center}
+}
 .hero-trust{
   display:flex;align-items:center;gap:.7rem;margin-top:2.2rem;
   font-size:.92rem;color:var(--muted);
@@ -409,7 +414,7 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 /* ============================================================
    VALUE PROPOSITION
    ============================================================ */
-.value{background:var(--paper);border-bottom:1px solid var(--line)}
+.value{background:var(--paper);border-block:1px solid var(--line)}
 .value-grid{
   display:grid;grid-template-columns:repeat(3,1fr);
   gap:clamp(1.5rem,4vw,3rem);margin-top:3.25rem;text-align:center;
@@ -464,7 +469,7 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 /* ============================================================
    SERVICES
    ============================================================ */
-.services{background:var(--paper);border-block:1px solid var(--line)}
+.services{background:var(--paper);border-bottom:1px solid var(--line)}
 .services-grid{
   display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
   margin-top:3rem;
@@ -784,16 +789,20 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
     <div class="reveal">
       <p class="eyebrow">Bookkeeping for business owners</p>
       <h1 id="hero-title">Clean books. Clear numbers. <em>One less thing</em> on your plate.</h1>
-      <p class="hero-sub">You started your business to do the work you love — not to spend
-      Sunday nights untangling receipts. I keep your books accurate, current, and
-      tax-ready, and I explain everything in plain English. No jargon, no rushing,
-      no judgment about how far behind you are.</p>
+      <p class="hero-sub">I help business owners achieve accurate, up-to-date books
+      that can save $5,000 to $10,000 a year in missed deductions, costly mistakes,
+      and extra CPA cleanup fees. Through timely reconciliation, transaction
+      management, and financial reporting, I reduce your financial stress so you
+      can make data-driven decisions that support growth and profitability for
+      your business.</p>
 
       <div class="hero-ctas">
-        <a class="btn btn-primary js-book-cta" href="#contact">Book a free consultation
+        <a class="btn btn-primary" href="#contact">Contact me for a free evaluation of your books
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="btn btn-ghost" href="#services">See what I handle</a>
+        <a class="btn btn-gold" href="https://calendly.com/patsbookkeeping25/30min" target="_blank" rel="noopener noreferrer">Schedule now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v4M16 3v4"/></svg>
+        </a>
       </div>
 
       <p class="hero-contact" aria-label="Call or email Patricia">
@@ -837,69 +846,13 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 </div>
 
 <!-- ============================================================
-     VALUE PROPOSITION SECTION — what hiring Patricia actually
-     buys you. Sits right after the hero, before her story.
-     ============================================================ -->
-<section class="value" id="value" aria-labelledby="value-title">
-  <div class="wrap">
-    <div class="reveal" style="text-align:center;max-width:760px;margin-inline:auto">
-      <p class="eyebrow" style="justify-content:center">Why it's worth it</p>
-      <h2 class="section-title" id="value-title" style="margin-inline:auto">What you get back is bigger than clean books</h2>
-      <p class="section-intro" style="margin-inline:auto">Bookkeeping isn't really
-      about the numbers. It's about what accurate numbers buy you: your time,
-      your calm, and decisions you can actually trust.</p>
-    </div>
-
-    <div class="value-grid">
-      <div class="value-card reveal">
-        <div class="value-icon" aria-hidden="true">
-          <!-- clock icon -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-        </div>
-        <h3>Your time back</h3>
-        <p>The hours you spend wrestling receipts and invoices go back where they
-        belong — into your customers, your craft, and your evenings.</p>
-      </div>
-
-      <div class="value-card reveal d1">
-        <div class="value-icon" aria-hidden="true">
-          <!-- folder with check icon -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4L11 7.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-12z"/><path d="M9 14.5l2 2 4-4.5"/></svg>
-        </div>
-        <h3>Tax-ready, all year</h3>
-        <p>QuickBooks kept organized and reconciled every single month — so tax
-        season becomes a simple handoff to your CPA, not an April panic.</p>
-      </div>
-
-      <div class="value-card reveal d2">
-        <div class="value-icon" aria-hidden="true">
-          <!-- rising chart icon -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M7.5 14.5l4-4.5 3 3 5-6"/><path d="M19.5 10.5V7h-3.5"/></svg>
-        </div>
-        <h3>Decisions with confidence</h3>
-        <p>When you know exactly what's coming in and going out, pricing, hiring,
-        and growing stop being guesswork and start being choices.</p>
-      </div>
-    </div>
-
-    <div class="value-cta reveal">
-      <a class="btn btn-primary js-book-cta" href="#contact">Book a free consultation
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <span class="value-note">Free evaluation of your books &middot; new-client pricing &middot; no judgment about where they stand</span>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     ABOUT SECTION — Patricia's story. Edit freely; write like
-     you talk. The [EDIT: ...] brackets need your real details.
+     ABOUT SECTION — Patricia's story. Sits right after the hero
+     and specialty strip. Edit freely; write like you talk.
      ============================================================ -->
 <section id="about" aria-labelledby="about-title">
   <div class="wrap about-grid">
     <div class="about-copy reveal d1">
-      <p class="eyebrow">Meet Patricia</p>
-      <h2 class="section-title" id="about-title">The bookkeeper who actually picks up the phone</h2>
+      <h2 class="section-title" id="about-title">Meet Patricia</h2>
       <div style="margin-top:1.25rem">
         <p>Hi, I'm Patricia Woods. I help business owners <strong>save time, cut
         expenses, grow profits, and minimize tax liability</strong> — starting
@@ -949,6 +902,61 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
           <span>Your data handled with strict confidentiality</span>
         </li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     VALUE PROPOSITION SECTION — what hiring Patricia actually
+     buys you. Sits right after her story, before the services.
+     ============================================================ -->
+<section class="value" id="value" aria-labelledby="value-title">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;max-width:760px;margin-inline:auto">
+      <p class="eyebrow" style="justify-content:center">Why it's worth it</p>
+      <h2 class="section-title" id="value-title" style="margin-inline:auto">What you get back is bigger than clean books</h2>
+      <p class="section-intro" style="margin-inline:auto">Bookkeeping isn't really
+      about the numbers. It's about what accurate numbers buy you: your time,
+      your calm, and decisions you can actually trust.</p>
+    </div>
+
+    <div class="value-grid">
+      <div class="value-card reveal">
+        <div class="value-icon" aria-hidden="true">
+          <!-- clock icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        </div>
+        <h3>Your time back</h3>
+        <p>The hours you spend wrestling receipts and invoices go back where they
+        belong — into your customers, your craft, and your evenings.</p>
+      </div>
+
+      <div class="value-card reveal d1">
+        <div class="value-icon" aria-hidden="true">
+          <!-- folder with check icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4L11 7.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-12z"/><path d="M9 14.5l2 2 4-4.5"/></svg>
+        </div>
+        <h3>Tax-ready, all year</h3>
+        <p>QuickBooks kept organized and reconciled every single month — so tax
+        season becomes a simple handoff to your CPA, not an April panic.</p>
+      </div>
+
+      <div class="value-card reveal d2">
+        <div class="value-icon" aria-hidden="true">
+          <!-- rising chart icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M7.5 14.5l4-4.5 3 3 5-6"/><path d="M19.5 10.5V7h-3.5"/></svg>
+        </div>
+        <h3>Decisions with confidence</h3>
+        <p>When you know exactly what's coming in and going out, pricing, hiring,
+        and growing stop being guesswork and start being choices.</p>
+      </div>
+    </div>
+
+    <div class="value-cta reveal">
+      <a class="btn btn-primary js-book-cta" href="#contact">Book a free consultation
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <span class="value-note">Free evaluation of your books &middot; new-client pricing &middot; no judgment about where they stand</span>
     </div>
   </div>
 </section>
