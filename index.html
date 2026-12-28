@@ -348,11 +348,12 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 .hero h1{font-size:clamp(2.4rem,5.2vw,3.9rem);font-weight:500}
 .hero h1 em{font-style:italic;color:var(--gold-600)}
 .hero-sub{margin-top:1.4rem;max-width:52ch;color:var(--muted);font-size:1.125rem}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
-.hero-ctas .btn{text-align:left}
+/* The two hero buttons stack at equal width so they stay balanced
+   on every screen size (the first label is long by design). */
+.hero-ctas{display:grid;grid-template-columns:minmax(0,max-content);gap:.9rem;margin-top:2.2rem}
+.hero-ctas .btn{justify-content:center;text-align:center}
 @media (max-width:560px){
-  .hero-ctas{flex-direction:column;align-items:stretch}
-  .hero-ctas .btn{justify-content:center;text-align:center}
+  .hero-ctas{grid-template-columns:1fr}
 }
 .hero-trust{
   display:flex;align-items:center;gap:.7rem;margin-top:2.2rem;
