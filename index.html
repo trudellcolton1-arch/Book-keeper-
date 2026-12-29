@@ -345,12 +345,9 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
 .hero h1{font-size:clamp(2.4rem,5.2vw,3.9rem);font-weight:500}
 .hero h1 em{font-style:italic;color:var(--gold-600)}
 .hero-sub{margin-top:1.4rem;max-width:52ch;color:var(--muted);font-size:1.125rem}
-/* The two hero buttons stack at equal width so they stay balanced
-   on every screen size (the first label is long by design). */
-.hero-ctas{display:grid;grid-template-columns:minmax(0,max-content);gap:.9rem;margin-top:2.2rem}
-.hero-ctas .btn{justify-content:center;text-align:center}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
 @media (max-width:560px){
-  .hero-ctas{grid-template-columns:1fr}
+  .hero-ctas .btn{width:100%;justify-content:center;text-align:center}
 }
 .hero-trust{
   display:flex;align-items:center;gap:.7rem;margin-top:2.2rem;
@@ -791,9 +788,6 @@ section{padding-block:clamp(4.25rem,9vw,7.5rem)}
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#contact">Contact me for a free evaluation of your books
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-gold" href="https://calendly.com/patsbookkeeping25/30min" target="_blank" rel="noopener noreferrer">Schedule now
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v4M16 3v4"/></svg>
         </a>
       </div>
 
